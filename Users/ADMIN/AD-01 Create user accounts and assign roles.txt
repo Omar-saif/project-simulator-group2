@@ -1,0 +1,1 @@
+As an Administrator, I want to view audit logs of user activities so that I can trace changes and detect misuse.
